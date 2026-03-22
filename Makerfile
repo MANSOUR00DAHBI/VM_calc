@@ -1,0 +1,10 @@
+.PHONY: all 
+
+CC= gcc 
+
+OUT= build/setup.exe
+
+all: OUT
+
+OUT: main.c
+	$(CC) main.c -o $(OUT)
